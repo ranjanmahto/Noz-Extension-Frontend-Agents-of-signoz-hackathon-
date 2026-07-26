@@ -24,6 +24,13 @@ Noz-Extension Frontend is a React-based dashboard that enables engineers to conn
 - Mapping
 - AI Chat
 
+- <img width="1597" height="838" alt="image" src="https://github.com/user-attachments/assets/be3dc39c-b437-4cfc-a643-31c5291335bd" />
+<img width="1571" height="330" alt="image" src="https://github.com/user-attachments/assets/1d5e2752-3610-42bb-b212-c80bb0ad4b22" />
+<img width="1557" height="716" alt="image" src="https://github.com/user-attachments/assets/5f385c73-8d56-49ed-9871-e5b257394777" />
+
+
+
+
 The chat interface remains disabled until service mapping is completed.
 
 ---
